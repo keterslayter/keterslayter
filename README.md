@@ -7,7 +7,6 @@ every repo is different but everyone shares the same generic AI configs. caliber
 **what im working on**
 
 - [caliber](https://github.com/caliber-ai-org/caliber) — detects and syncs MCP servers, cursor rules, claude code skills, plugins across your team
-- [caliber growth](https://caliber-ai.up.railway.app/) — dashboard tracking community feedback across reddit, github, twitter
 
 **stack i use daily:** claude code, cursor, typescript, go, postgres, next.js
 
